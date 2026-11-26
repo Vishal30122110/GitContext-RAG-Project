@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+streamlit
+pydantic
+python-dotenv
+gitpython
+tree-sitter
+tree-sitter-python
+tree-sitter-javascript
+qdrant-client
+fastembed
+groq
+httpx
+tenacity
+pytest
